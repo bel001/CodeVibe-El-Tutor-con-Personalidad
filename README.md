@@ -20,6 +20,7 @@
 ## 📖 What is CodeVibe?
 
 CodeVibe is an interactive web application that explains code using different AI personalities, each with its own unique voice and style. Whether you want a strict drill sergeant yelling at your code, a sweet grandma explaining with love, or a zen master finding balance in your algorithms, CodeVibe has you covered.
+<img width="1920" height="970" alt="GIthub" src="https://github.com/user-attachments/assets/7499edaf-4ffb-4bb8-8683-9ca83cdff56e" />
 
 ## ✨ Features
 
@@ -39,6 +40,7 @@ CodeVibe is an interactive web application that explains code using different AI
 - **🐛 Fix Bugs**: Identify and fix errors automatically
 - **📝 Document**: Add docstrings and comments
 - **⚡ Optimize**: Improve speed and memory usage
+<img width="1920" height="975" alt="2" src="https://github.com/user-attachments/assets/2013b792-d3e3-4544-ba15-08c51fdfa657" />
 
 ### 💬 Interactive Chat
 - Follow-up questions maintaining personality context
@@ -153,6 +155,7 @@ CodeVibe/
 ## 📖 ¿Qué es CodeVibe?
 
 CodeVibe es una aplicación web interactiva que explica código usando diferentes personalidades de IA, cada una con su propia voz y estilo único. Ya sea que quieras un sargento instructor estricto gritándole a tu código, una abuelita tierna explicando con amor, o un maestro zen encontrando equilibrio en tus algoritmos, CodeVibe lo tiene todo.
+<img width="1920" height="970" alt="GIthub" src="https://github.com/user-attachments/assets/ab0877bd-7a74-4ffa-ab3f-f899aa57d912" />
 
 ## ✨ Características
 
@@ -172,6 +175,7 @@ CodeVibe es una aplicación web interactiva que explica código usando diferente
 - **🐛 Arreglar Bugs**: Identifica y corrige errores automáticamente
 - **📝 Documentar**: Agrega docstrings y comentarios
 - **⚡ Optimizar**: Mejora la velocidad y uso de memoria
+<img width="1920" height="975" alt="2" src="https://github.com/user-attachments/assets/9c677da2-2c07-47b6-92cc-c2d47ea5f083" />
 
 ### 💬 Chat Interactivo
 - Preguntas de seguimiento manteniendo el contexto de la personalidad
@@ -283,8 +287,8 @@ CodeVibe/
 
 <div align="center">
 
-**Made with ❤️ for Hackathon 2024**
+**Made with ❤️ for Hackathon 2026**
 
-**Hecho con ❤️ para el Hackathon 2024**
+**Hecho con ❤️ para el Hackathon 2026**
 
 </div>
