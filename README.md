@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![CodeVibe Banner](https://img.shields.io/badge/CodeVibe-Hackathon%202024-blueviolet?style=for-the-badge)
+![CodeVibe Banner](https://img.shields.io/badge/CodeVibe-Hackathon%202026-blueviolet?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.12+-blue?style=flat-square&logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red?style=flat-square&logo=streamlit)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
